@@ -52,6 +52,12 @@ dl{margin:18px 0 0;display:grid;gap:12px}
 dt{font-weight:650}dd{margin:0}
 .photo{display:flex;gap:16px;align-items:center;margin-top:18px}
 .photo img{width:84px;height:84px;border-radius:50%}
+details{margin:0 0 12px}
+summary{cursor:pointer;font-weight:650;color:var(--link);padding:11px 0;min-height:46px}
+summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.plan{list-style:none;margin:0 0 8px;padding:0}
+.plan li{display:grid;grid-template-columns:4.2em 1fr;padding:9px 0;border-top:1px solid var(--line);line-height:1.45}
+.plan b{font-variant-numeric:tabular-nums;font-weight:650;color:var(--soft)}
 footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 40px;color:var(--soft)}
 footer a{margin-right:18px;display:inline-block;padding:6px 0}
 @media(min-width:640px){
@@ -83,6 +89,19 @@ footer a{margin-right:18px;display:inline-block;padding:6px 0}
     <p>Syarat itu ditulis sebelum gamenya dibuat. Sebelumnya ada empat ide yang ditimbang, dua dibuat sketsanya sampai bisa dimainkan, dan satu yang dilanjutkan.</p>
     <p><b>Yang dipelajari:</b> cara menimbang ide dengan bukti, menulis arti "selesai" sejak awal, dan memilih isi yang dipotong ketika waktunya mepet.</p>
     <p><b>Cocok untuk:</b> developer, tech lead, dan mahasiswa yang mengerjakan project bersama.</p>
+    <details>
+      <summary>Lihat susunan 45 menit</summary>
+      <ol class="plan">
+        <li><b>0–2</b><span>Pembuka</span></li>
+        <li><b>2–7</b><span>Memilih satu dari empat ide</span></li>
+        <li><b>7–12</b><span>Menulis syarat rilis sebelum kodenya</span></li>
+        <li><b>12–17</b><span>Memotong isi supaya tanggal rilisnya bisa maju</span></li>
+        <li><b>17–23</b><span>Bug yang lolos dari semua test</span></li>
+        <li><b>23–33</b><span>Latihan: peserta menulis tiga syarat batal rilis untuk aplikasinya sendiri</span></li>
+        <li><b>33–35</b><span>Empat pertanyaan untuk dibawa pulang</span></li>
+        <li><b>35–45</b><span>Tanya jawab</span></li>
+      </ol>
+    </details>
   </article>
 
   <article>
@@ -91,6 +110,18 @@ footer a{margin-right:18px;display:inline-block;padding:6px 0}
     <p>Peserta ikut menebak lewat <a href="https://boleh-nggak.admuiux.com">demo di browser</a>: bayar Rp&nbsp;250.000, hapus data, atau kirim email ke semua pelanggan. Untuk peserta developer, ada juga celah di aturan contoh saya sendiri: push ke main pernah lolos, padahal semua test lulus.</p>
     <p><b>Yang dipelajari:</b> cara memilah satu pekerjaan sendiri menjadi tiga: boleh jalan, tanya dulu, dan ditolak.</p>
     <p><b>Cocok untuk:</b> siapa saja yang mulai memakai AI agent. Tidak perlu bisa coding. <a href="https://admuiux.com/blog/gate-ai-agent-lubang-di-policy-sendiri">Baca tulisannya</a></p>
+    <details>
+      <summary>Lihat susunan 45 menit</summary>
+      <ol class="plan">
+        <li><b>0–4</b><span>Pembuka: pekerjaan apa yang ingin diserahkan ke AI?</span></li>
+        <li><b>4–12</b><span>Tiga tingkat izin dan contohnya</span></li>
+        <li><b>12–19</b><span>Peserta menebak lewat demo di HP masing-masing</span></li>
+        <li><b>19–22</b><span>Tanya jawab pendek</span></li>
+        <li><b>22–32</b><span>Demo: bayar minus Rp&nbsp;5 juta yang lolos dari aturan lama saya</span></li>
+        <li><b>32–36</b><span>Memilah satu pekerjaan peserta bersama-sama</span></li>
+        <li><b>36–45</b><span>Tanya jawab</span></li>
+      </ol>
+    </details>
   </article>
 
   <article>
@@ -99,6 +130,17 @@ footer a{margin-right:18px;display:inline-block;padding:6px 0}
     <p>Versi awal aplikasi nota saya langsung mengalikan. Sekarang aplikasinya bertanya dulu kepada penjual. Kalimat lain yang dibahas di sesi ini: "25rb", "sudah transfer ya kak", dan "diambil minggu depan".</p>
     <p><b>Yang dipelajari:</b> cara mengenali kalimat yang artinya lebih dari satu, dan kapan program sebaiknya bertanya.</p>
     <p><b>Cocok untuk:</b> developer dan pembuat produk untuk pengguna Indonesia. <a href="https://nota.admuiux.com">Coba aplikasinya</a></p>
+    <details>
+      <summary>Lihat susunan 45 menit</summary>
+      <ol class="plan">
+        <li><b>0–3</b><span>Pembuka: satu chat, dua total</span></li>
+        <li><b>3–11</b><span>Cara orang menulis harga di chat</span></li>
+        <li><b>11–19</b><span>Kapan program menghitung sendiri, kapan bertanya</span></li>
+        <li><b>19–26</b><span>"Sudah transfer ya kak" belum berarti uangnya masuk</span></li>
+        <li><b>26–36</b><span>Latihan: peserta mengetik chat sendiri dan mencari yang salah dibaca aplikasinya</span></li>
+        <li><b>36–45</b><span>Tanya jawab</span></li>
+      </ol>
+    </details>
   </article>
 </section>
 
@@ -118,7 +160,7 @@ Link acara atau komunitas:</p>
   <p><a href="https://admuiux.com/contact"><b>Buka halaman kontak</b></a> dan tempel di kolom Pesan. Balasannya ke email yang Anda isi di sana.</p>
   <dl>
     <div><dt>Tempat</dt><dd>Online, dalam bahasa Indonesia</dd></div>
-    <div><dt>Durasi</dt><dd>Sekitar 45 menit termasuk tanya jawab, bisa disesuaikan</dd></div>
+    <div><dt>Durasi</dt><dd>45 menit termasuk tanya jawab, atau versi 30 menit</dd></div>
     <div><dt>Waktu</dt><dd>Mohon kirim undangan paling lambat 7 hari sebelum acara</dd></div>
     <div><dt>Isi</dt><dd>Tanpa jualan di dalam sesi</dd></div>
   </dl>
