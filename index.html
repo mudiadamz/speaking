@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="photo.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfilePage","url":"https://mudiadamz.github.io/speaking/","inLanguage":"id","dateModified":"2026-12-25","mainEntity":{"@type":"Person","@id":"https://mudiadamz.github.io/speaking/#adam","name":"Adam Mudianto","alternateName":["adm.uiux","mudiadamz"],"jobTitle":"Developer lead","description":"Developer lead dari Indonesia. Membuat software sejak 2015, sekarang memimpin pembuatan aplikasi, alat untuk AI agent, dan satu game untuk browser HP.","image":"https://mudiadamz.github.io/speaking/photo.png","url":"https://mudiadamz.github.io/speaking/","sameAs":["https://admuiux.com","https://www.threads.com/@adm.uiux","https://github.com/mudiadamz"],"knowsAbout":["Memimpin build software","Izin AI agent","Aplikasi untuk pengguna Indonesia"]}}
+{"@context":"https://schema.org","@type":"ProfilePage","url":"https://mudiadamz.github.io/speaking/","inLanguage":"id","dateModified":"2026-12-26","mainEntity":{"@type":"Person","@id":"https://mudiadamz.github.io/speaking/#adam","name":"Adam Mudianto","alternateName":["adm.uiux","mudiadamz"],"jobTitle":"Developer lead","description":"Developer lead dari Indonesia. Membuat software sejak 2015, sekarang memimpin pembuatan aplikasi, alat untuk AI agent, dan satu game untuk browser HP.","image":"https://mudiadamz.github.io/speaking/photo.png","url":"https://mudiadamz.github.io/speaking/","sameAs":["https://admuiux.com","https://www.threads.com/@adm.uiux","https://github.com/mudiadamz"],"knowsAbout":["Memimpin build software","Izin AI agent","Aplikasi untuk pengguna Indonesia"]}}
 </script>
 <style>
 :root{--ink:#1b1712;--soft:#62594d;--line:#e4ddd2;--dark:#15110c;--gold:#e9b23c;--link:#8a5a00}
@@ -66,6 +66,9 @@ footer a{margin-right:18px;display:inline-block;padding:6px 0}
  header img{width:190px;height:190px;order:2}
  dl div{display:grid;grid-template-columns:130px 1fr}
 }
+figure{margin:0 0 16px;max-width:390px}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
+figcaption{margin-top:6px;font-size:.9rem;line-height:1.45;color:var(--soft)}
 </style>
 </head>
 <body>
@@ -106,7 +109,7 @@ footer a{margin-right:18px;display:inline-block;padding:6px 0}
 
   <article>
     <h3>AI agent: mana yang boleh jalan sendiri, mana yang harus bertanya dulu</h3>
-    <p class="case"><span>AI mau membayar supplier, batasnya Rp&nbsp;100.000</span>Bayar Rp&nbsp;250.000<strong>Harus bertanya dulu</strong></p>
+    <figure><img src="layar-izin.png" width="390" height="342" loading="lazy" alt="Layar demo: Rp 250.000, jawabannya Tanya kamu dulu, berhenti sampai kamu bilang iya"><figcaption>AI mau membayar supplier Rp&nbsp;250.000, batasnya Rp&nbsp;100.000.</figcaption></figure>
     <p>Peserta ikut menebak lewat <a href="https://boleh-nggak.admuiux.com">demo di browser</a>: bayar Rp&nbsp;250.000, hapus data, atau kirim email ke semua pelanggan. Untuk peserta developer, ada juga celah di aturan contoh saya sendiri: push ke main pernah lolos, padahal semua test lulus.</p>
     <p><b>Yang dipelajari:</b> cara memilah satu pekerjaan sendiri menjadi tiga: boleh jalan, tanya dulu, dan ditolak.</p>
     <p><b>Cocok untuk:</b> siapa saja yang mulai memakai AI agent. Tidak perlu bisa coding. <a href="https://admuiux.com/blog/gate-ai-agent-lubang-di-policy-sendiri">Baca tulisannya</a></p>
@@ -126,7 +129,7 @@ footer a{margin-right:18px;display:inline-block;padding:6px 0}
 
   <article>
     <h3>Membuat program yang membaca chat orang Indonesia</h3>
-    <p class="case"><span>Chat dari pembeli</span>beras 5kg 70rb<strong>Rp&nbsp;70.000 atau Rp&nbsp;350.000?</strong></p>
+    <figure><img src="layar-nota.png" width="390" height="291" loading="lazy" alt="Layar aplikasi nota: 70.000 itu per kg, atau untuk semuanya? Pilihannya 350.000 atau 70.000"><figcaption>Chat pembeli "beras 5kg 70rb" di aplikasinya sekarang (data contoh).</figcaption></figure>
     <p>Versi awal aplikasi nota saya langsung mengalikan. Sekarang aplikasinya bertanya dulu kepada penjual. Kalimat lain yang dibahas di sesi ini: "25rb", "sudah transfer ya kak", dan "diambil minggu depan".</p>
     <p><b>Yang dipelajari:</b> cara mengenali kalimat yang artinya lebih dari satu, dan kapan program sebaiknya bertanya.</p>
     <p><b>Cocok untuk:</b> developer dan pembuat produk untuk pengguna Indonesia. <a href="https://nota.admuiux.com">Coba aplikasinya</a></p>
