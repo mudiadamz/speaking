@@ -1,6 +1,6 @@
 # Mengundang Adam Mudianto
 
-Halaman untuk panitia acara, podcast, dan komunitas: tiga topik, bio dan foto siap pakai, dan format undangan yang bisa disalin.
+Halaman untuk panitia acara, podcast, dan komunitas: empat topik, bio dan foto siap pakai, dan format undangan yang bisa disalin.
 
 **[Buka halamannya](https://mudiadamz.github.io/speaking/)**
 
