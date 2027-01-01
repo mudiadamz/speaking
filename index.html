@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Adam Mudianto, Developer Lead: Undang sebagai Pembicara AI Agent</title>
+<title>Adam Mudianto, Developer Lead: Pembicara Software, Game, AI Agent</title>
 <meta name="description" content="Undang Adam Mudianto, developer lead, sebagai pembicara online: memimpin build software, game buatan sendiri, AI agent, dan aplikasi untuk pengguna Indonesia. Ada bio dan foto.">
 <link rel="canonical" href="https://mudiadamz.github.io/speaking/">
 <meta property="og:type" content="profile">
@@ -27,15 +27,21 @@ body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif
 .in{max-width:760px;margin:0 auto;padding:0 20px}
 a{color:var(--link);text-underline-offset:3px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-header{background:var(--dark);color:#fff;padding:36px 0 40px}
-header .in{display:grid;gap:22px}
-header img{width:128px;height:128px;border-radius:50%;display:block}
-h1{font-size:clamp(2.1rem,9vw,3.4rem);line-height:1.05;letter-spacing:-.025em;margin:0 0 12px;text-wrap:balance}
+header{background:var(--dark);color:#fff;padding:28px 0 32px}
+header .in{display:grid;grid-template-columns:80px 1fr;gap:16px;align-items:center}
+header img{width:80px;height:80px;border-radius:50%;display:block}
+h1{font-size:clamp(2.1rem,9vw,3.4rem);line-height:1.05;letter-spacing:-.025em;margin:0;text-wrap:balance}
+.intro{grid-column:1/-1}
+.topics{margin:4px 0 0;padding:0 0 0 1.25em;color:var(--gold)}
+.topics li{border-top:1px solid #3a3327;line-height:1.35}
+.topics a{display:block;padding:9px 0;color:#fff;text-decoration:none}
+.topics a:hover{text-decoration:underline}
+article{scroll-margin-top:12px}
 .who{font-size:1.2rem;line-height:1.45;margin:0;color:#f3ead9;max-width:32em}
 .who b{color:var(--gold);font-weight:650}
 .also{margin:12px 0 0;font-size:.95rem;line-height:1.5;color:#cfc5b4;max-width:34em}
 .also a,.who a{color:var(--gold)}
-.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
 .go a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:8px;font-weight:650;text-decoration:none;color:#fff;border:1px solid #5c5244}
 .go a.main{background:var(--gold);color:var(--dark);border-color:var(--gold)}
 section{padding:44px 0 0}
@@ -65,9 +71,11 @@ summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 40px;color:var(--soft)}
 footer a{margin-right:18px;display:inline-block;padding:6px 0}
 @media(min-width:640px){
- header{padding:60px 0 64px}
- header .in{grid-template-columns:1fr 190px;align-items:center}
- header img{width:190px;height:190px;order:2}
+ header{padding:52px 0 56px}
+ header .in{grid-template-columns:1fr 190px;gap:16px 28px}
+ header img{width:190px;height:190px;grid-column:2;grid-row:1/span 2}
+ h1{grid-column:1;grid-row:1;align-self:end}
+ .intro{grid-column:1;grid-row:2;align-self:start}
  dl div{display:grid;grid-template-columns:130px 1fr}
 }
 figure{margin:0 0 16px;max-width:390px}
@@ -78,10 +86,16 @@ figcaption{margin-top:6px;font-size:.9rem;line-height:1.45;color:var(--soft)}
 <body>
 <header><div class="in">
   <img src="photo.png" width="190" height="190" alt="Foto Adam Mudianto">
-  <div>
-    <h1>Adam Mudianto</h1>
-    <p class="who"><b>Developer lead.</b> Membuat software sejak 2015. Sekarang memimpin pembuatan aplikasi, alat untuk AI agent, dan Piring Kondangan, game untuk browser HP. Saya juga membangun dan memimpin <a href="https://gaming.men">gaming.men</a>, daftar game buatan orang Indonesia.</p>
-    <p class="also">Nama saya juga ada di <a href="https://github.com/rizafahmi/awesome-speakers-id#online">Awesome Speakers Indonesia</a>, daftar pembicara di GitHub.</p>
+  <h1>Adam Mudianto</h1>
+  <div class="intro">
+    <p class="who"><b>Developer lead.</b> Membuat software sejak 2015. Sekarang memimpin pembuatan game, aplikasi, dan alat untuk AI agent, serta <a href="https://gaming.men">gaming.men</a>, daftar game buatan orang Indonesia.</p>
+    <p class="also">Bisa diundang bicara soal:</p>
+    <ol class="topics">
+      <li><a href="#topik-build">Memimpin build dari ide sampai rilis</a></li>
+      <li><a href="#topik-pemain">Game sudah jadi, siapa yang main?</a></li>
+      <li><a href="#topik-agent">AI agent dan batas izinnya</a></li>
+      <li><a href="#topik-chat">Program yang membaca chat orang Indonesia</a></li>
+    </ol>
     <div class="go"><a class="main" href="#undang">Undang Adam</a><a href="#tulisan">Minta tulisan</a><a href="#bio">Ambil bio dan foto</a></div>
   </div>
 </div></header>
@@ -91,7 +105,7 @@ figcaption{margin-top:6px;font-size:.9rem;line-height:1.45;color:var(--soft)}
   <h2>Empat topik yang bisa saya bawakan</h2>
   <p class="lead">Untuk acara komunitas, kampus, dan podcast yang mencari pembicara tentang cara memimpin build, game, atau AI agent. Semua contohnya dari project yang saya kerjakan, dan bisa dibuka peserta di HP masing-masing.</p>
 
-  <article>
+  <article id="topik-build">
     <h3>Memimpin pembuatan software dari ide sampai rilis</h3>
     <p class="case"><span>Syarat rilis Piring Kondangan, ditulis sebelum kodenya</span>Layar berhenti lebih dari setengah detik di tengah ronde<strong>Rilis ditunda</strong></p>
     <p>Syarat itu ditulis sebelum gamenya dibuat. Sebelumnya ada empat ide yang ditimbang, dua dibuat sketsanya sampai bisa dimainkan, dan satu yang dilanjutkan. Hasilnya Piring Kondangan, yang rilis 31 Desember 2026. Yang tidak sesuai rencana ikut dibahas. Di minggu rilis tampilannya saya ganti jadi 3D, sehingga cek rilis yang lama gugur dan tidak diulang penuh. Kelancaran di HP asli belum diukur. Pada hari rilis ketahuan papan skornya tidak menyimpan skor, dan itu dibetulkan hari itu juga. <a href="https://piring.admuiux.com">Main gamenya</a></p>
@@ -113,7 +127,7 @@ figcaption{margin-top:6px;font-size:.9rem;line-height:1.45;color:var(--soft)}
     </details>
   </article>
 
-  <article>
+  <article id="topik-pemain">
     <h3>Sesudah game jadi, siapa yang memainkannya?</h3>
     <figure><img src="layar-daftar.png" width="390" height="460" loading="lazy" alt="Beranda gaming.men di layar selebar HP: Game buatan Indonesia, game hari ini, dan daftar 205 game"><figcaption>gaming.men di layar selebar HP, 1 Januari 2027.</figcaption></figure>
     <p class="case"><span>Piring Kondangan, sesudah rilis, hitungan 1 Januari 2027 pukul 15.44 WIB</span>70 ronde selesai dimainkan<strong>Tombol kirim ke teman ditekan 0 kali</strong></p>
@@ -133,7 +147,7 @@ figcaption{margin-top:6px;font-size:.9rem;line-height:1.45;color:var(--soft)}
     </details>
   </article>
 
-  <article>
+  <article id="topik-agent">
     <h3>AI agent: mana yang boleh jalan sendiri, mana yang harus bertanya dulu</h3>
     <figure><img src="layar-izin.png" width="390" height="342" loading="lazy" alt="Layar demo: Rp 250.000, jawabannya Tanya kamu dulu, berhenti sampai kamu bilang iya"><figcaption>AI mau membayar supplier Rp&nbsp;250.000, batasnya Rp&nbsp;100.000.</figcaption></figure>
     <p>Peserta ikut menebak lewat <a href="https://boleh-nggak.admuiux.com">demo di browser</a>: bayar Rp&nbsp;250.000, hapus data, atau kirim email ke semua pelanggan. Untuk peserta developer, ada juga celah di aturan contoh saya sendiri: push ke main pernah lolos, padahal semua test lulus.</p>
@@ -153,7 +167,7 @@ figcaption{margin-top:6px;font-size:.9rem;line-height:1.45;color:var(--soft)}
     </details>
   </article>
 
-  <article>
+  <article id="topik-chat">
     <h3>Membuat program yang membaca chat orang Indonesia</h3>
     <figure><img src="layar-nota.png" width="390" height="291" loading="lazy" alt="Layar aplikasi nota: 70.000 itu per kg, atau untuk semuanya? Pilihannya 350.000 atau 70.000"><figcaption>Chat pembeli "beras 5kg 70rb" di aplikasinya sekarang (data contoh).</figcaption></figure>
     <p>Versi awal aplikasi nota saya langsung mengalikan. Sekarang aplikasinya bertanya dulu kepada penjual. Contoh kedua dari Giliran Siapa, aplikasi jadwal piket saya: waktu dites, "terima kasih" di bawah daftar nama ikut kebagian ronda. Kalimat lain yang dibahas di sesi ini: "25rb", "sudah transfer ya kak", dan "diambil minggu depan".</p>
@@ -216,10 +230,11 @@ Link acara atau komunitas:</p>
     <button type="button" data-copy="short">Salin bio pendek</button>
   </div>
   <div class="box">
-    <p id="long">Adam Mudianto adalah developer lead dari Indonesia yang membuat software sejak 2015. Ia memimpin pembuatan aplikasi, alat untuk AI agent, dan Piring Kondangan, game untuk browser HP yang rilis 31 Desember 2026. Ia juga membangun dan memimpin gaming.men, daftar game buatan orang Indonesia yang bisa langsung dimainkan di browser. Tiga karyanya yang lain juga bisa dicoba gratis: Giliran Siapa, yang membuat jadwal piket dan ronda dari daftar nama; Chat Jadi Nota, yang mengubah chat pesanan menjadi nota, dan agent-gate, yang mengatur kapan AI agent harus bertanya dulu. Tulisannya ada di admuiux.com/blog.</p>
+    <p id="long">Adam Mudianto adalah developer lead dari Indonesia yang membuat software sejak 2015. Ia memimpin pembuatan aplikasi, alat untuk AI agent, dan Piring Kondangan, game untuk browser HP yang rilis 31 Desember 2026. Ia juga membangun dan memimpin gaming.men, daftar game buatan orang Indonesia yang bisa langsung dimainkan di browser. Karyanya yang lain antara lain Dapur PO, untuk mengecek apakah order pre-order makanan masih muat; Giliran Siapa, yang membuat jadwal piket dan ronda dari daftar nama; dan agent-gate, yang mengatur kapan AI agent harus bertanya dulu. Tulisannya ada di admuiux.com/blog.</p>
     <button type="button" data-copy="long">Salin bio panjang</button>
   </div>
   <div class="photo"><img src="photo.png" width="84" height="84" alt=""><a href="photo.png" download="adam-mudianto.png">Unduh foto (512 x 512)</a></div>
+  <p>Nama saya juga ada di <a href="https://github.com/rizafahmi/awesome-speakers-id#online">Awesome Speakers Indonesia</a>, daftar pembicara di GitHub, dan di <a href="https://uses.tech">uses.tech</a>.</p>
 </section>
 </main>
 
